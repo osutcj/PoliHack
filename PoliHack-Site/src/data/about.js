@@ -1,5 +1,11 @@
 export const networkingImages = [
   {
+    src: "/assets/Images/Networking6.jpg",
+    alt: "Networking",
+    title: "PoliHack V.16 Networking",
+    caption: "Meet other participants at a talk and get to know each other!",
+  },
+  {
     src: "/assets/Images/Networking3.jpg",
     alt: "Networking",
     title: "PoliHack V.16 Networking",
