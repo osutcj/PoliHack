@@ -29,9 +29,9 @@ export default function AboutSection() {
             our chill zones give you the perfect space to recharge.
           </p>
           <p className={styles.text}>
-            With five exciting categories, there&apos;s a challenge for everyone:
-            whether you&apos;re into web design, app development, embedded
-            systems, cybersecurity, or just starting your tech journey,
+            With five exciting categories, there&apos;s a challenge for
+            everyone: whether you&apos;re into web design, app development,
+            embedded systems, cybersecurity, or just starting your tech journey,
             you&apos;ll find your place at PoliHack!
           </p>
         </div>
@@ -45,7 +45,7 @@ export default function AboutSection() {
           <CategoryCard
             title="Cybersecurity"
             icon="SafetyCertificateOutlined"
-            description="Embrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You&apos;ll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security."
+            description="Embrace the digital frontier by protecting digital assets and networks from threats. Explore the world of cybersecurity, develop robust defense mechanisms, and implement smart security solutions to safeguard the digital realm. You'll learn to think like both a defender and a problem-solver, understanding real-world challenges in digital security."
           />
           <CategoryCard
             title="Embedded Systems"
@@ -78,18 +78,13 @@ export default function AboutSection() {
             adventure. Connect, collaborate, and leave your mark.
           </p>
         </div>
+
         <div className={styles.teamSection}>
           <h1 className={styles.headingHover}>Meet the team</h1>
+
           <Row className={styles.teamRow} justify="center" gutter={[32, 32]}>
-            {teamMembers.slice(0, 3).map((member) => (
-              <Col key={member.name} span={8} md={8} sm={24} xs={24}>
-                <TeamCard {...member} />
-              </Col>
-            ))}
-          </Row>
-          <Row className={styles.teamRow} justify="center" gutter={[32, 32]}>
-            {teamMembers.slice(3).map((member) => (
-              <Col key={member.name} span={6} md={6} sm={12} xs={24}>
+            {teamMembers.map((member) => (
+              <Col key={member.name} xs={24} sm={12} md={8} lg={6}>
                 <TeamCard {...member} />
               </Col>
             ))}

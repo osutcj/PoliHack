@@ -2,10 +2,12 @@ import { InstagramOutlined, FacebookFilled, LinkedinFilled } from "@ant-design/i
 
 export default function TeamCard({ name, role, image, instagram, facebook, linkedin }) {
   return (
-    <div className="card w-100 mb-4 p-3 text-white center team-card">
-      <div className="image-circle">
+    <div className="card w-100 mb-4 p-3 text-white team-card">
+      <div className="image-container">
+    <div className="image-circle">
         <img src={image} alt={name} />
-      </div>
+    </div>
+  </div>
       <div className="card-body">
         <h3 className="card-title text-center mt-2">{name}</h3>
         <p className="card-text text-center">{role}</p>
