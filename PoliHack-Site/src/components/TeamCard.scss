@@ -1,35 +1,31 @@
 .image-container {
-    width: 15rem;
-    height: 15rem;
-    margin-bottom: 1rem;
+    width: clamp(9rem, 20vw, 15rem);
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 1rem;
+    flex-shrink: 0;
 }
 
 .image-circle {
     margin-left: auto;
     margin-right: auto;
-    width: 15rem;
-    height: 15rem;
+    width: 100%;
+    height: 100%;
     border-radius: 50%;
     overflow: hidden;
     position: relative;
 }
 
 .image-circle img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: center center;
 }
 
 .card {
     background-color: rgb(19, 19, 19, 0) !important;
-}
-
-.center {
-    display: flex !important;
-    justify-content: center !important;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .card-text {
@@ -37,9 +33,15 @@
 }
 
 .team-card {
+    width: 100%;
+    min-height: 26rem;
     border-radius: 16px;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
 }
-
 .team-instagram svg {
     width: 24px !important;
     height: 24px !important;
@@ -48,8 +50,30 @@
 
 .team-facebook svg,
 .team-linkedin svg {
-    margin-left: 12px;
     width: 24px !important;
     height: 24px !important;
     color: white !important;
+}
+
+.team-card .card-body {
+    width: 100%;
+    padding: 0.5rem 0 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-card .card-body > .d-flex {
+    margin-top: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (max-width: 576px) {
+    .team-card {
+        min-height: 22rem;
+        padding: 1rem !important;
+    }
 }
