@@ -15,7 +15,7 @@ export default function FeedbackPage() {
         <div className={styles.formContainer}>
           <iframe
             className={styles.form}
-            src="https://docs.google.com/forms/d/e/1FAIpQLSe7UsnfNKoZYfhPPdDzdxwB_XFSP_g0TCpKb9q3YpQSB6bceg/viewform?embedded=true"
+            src="https://docs.google.com/forms/d/e/1FAIpQLSfiYrnFzPR8qfSMOjzRyTZIg2yaWwCYqmJVcMtpjkvPa9o3mQ/viewform?embedded=true"
             width="940"
             height="1250"
             frameBorder="0"
